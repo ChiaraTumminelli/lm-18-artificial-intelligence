@@ -8,7 +8,7 @@ Course guides and study materials from the Artificial Intelligence track of the 
 | --- | --- |
 | [[INF0193] Metodologie e Tecnologie Didattiche per l’Informatica (PREFIT)](./[INF0193]%20Metodologie%20e%20Tecnologie%20Didattiche%20per%20l%E2%80%99Informatica%20(PREFIT)/README.md) | To be added |
 | [[MFN0946] Economia e Gestione delle Imprese Net Based](./[MFN0946]%20Economia%20e%20Gestione%20delle%20Imprese%20Net%20Based/README.md) | To be added |
-| [[MFN0951] Bioinformatica](./[MFN0951]%20Bioinformatica/README.md) | To be added |
+| [[MFN0951] Bioinformatica](./[MFN0951]%20Bioinformatica/README.md) | Notes, exercises, and oral exam paper |
 
 ## Course guide structure
 
