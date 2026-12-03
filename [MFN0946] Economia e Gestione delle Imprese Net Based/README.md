@@ -6,18 +6,12 @@ Computer Science MSc (LM-18) · Artificial Intelligence · University of Turin
 
 - [UniTo Moodle (2025/2026)](https://informatica.i-learn.unito.it/course/view.php?id=3628)
 
-## Syllabus and assessment
+## Assessment
 
-The academic year, official course sources, exam format, and grading criteria will be documented here.
+### 2024/2025 academic year
 
-## Notes and study summaries
+Assessment consisted of a single written exam covering course theory.
 
-Study materials will be added when available.
+## Study notes
 
-## Exercises
-
-Problem statements and worked solutions will be added when available.
-
-## Projects
-
-Project documentation and setup instructions will be added where applicable.
+The study notes are in Italian.
