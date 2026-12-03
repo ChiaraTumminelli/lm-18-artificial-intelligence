@@ -15,6 +15,12 @@ Computer Science MSc (LM-18) · Artificial Intelligence · University of Turin
 
 This description reflects the assessment format experienced by the repository author in 2024/2025.
 
+The course had no project requirement.
+
+### Paper presented at the oral exam
+
+Pengcheng Xi, Chang Shu, and Rafik Goubran (2018). [Abnormality Detection in Mammography using Deep Convolutional Neural Networks](https://arxiv.org/abs/1803.01906).
+
 ## Notes and study summaries
 
 Study materials will be added when available.
@@ -22,7 +28,3 @@ Study materials will be added when available.
 ## Exercises
 
 Problem statements and worked solutions will be added when available.
-
-## Projects
-
-Project documentation and setup instructions will be added where applicable.
