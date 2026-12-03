@@ -1,4 +1,4 @@
-# Computer Science MSc (LM-18)
+# Computer Science MSc (LM-18) · Artificial Intelligence
 
 Guide agli esami della laurea magistrale in Informatica (LM-18), Università degli Studi di Torino. L’indice raccoglie gli insegnamenti conclusi per cui è prevista una scheda.
 
