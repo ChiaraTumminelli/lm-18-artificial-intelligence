@@ -4,7 +4,12 @@ Computer Science MSc (LM-18) · Artificial Intelligence · University of Turin
 
 ## Syllabus and assessment
 
-The academic year, official course sources, exam format, and grading criteria will be documented here.
+### 2024/2025 academic year
+
+1. **Written exam.**
+2. **Oral exam.** Students selected a research paper, explained it, and discussed how it related to topics covered in the course.
+
+This description reflects the assessment format experienced by the repository author in 2024/2025.
 
 ## Notes and study summaries
 
