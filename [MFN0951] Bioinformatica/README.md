@@ -21,10 +21,12 @@ The course had no project requirement.
 
 Pengcheng Xi, Chang Shu, and Rafik Goubran (2018). [Abnormality Detection in Mammography using Deep Convolutional Neural Networks](https://arxiv.org/abs/1803.01906).
 
+- [Annotated copy (PDF, Italian annotations)](./%5BMFN0951%5D%20Abnormality%20Detection%20in%20Mammography%20using%20Deep%20Convolutional%20Neural%20Networks%20-%20Annotazioni.pdf)
+
 ## Notes and study summaries
 
-Study materials will be added when available.
+- [Bioinformatics notes (PDF, Italian)](./%5BMFN0951%5D%20Bioinformatica%20-%20Appunti.pdf)
 
 ## Exercises
 
-Problem statements and worked solutions will be added when available.
+- [Bioinformatics exercises (PDF, Italian)](./%5BMFN0951%5D%20Bioinformatica%20-%20Esercizi.pdf)
