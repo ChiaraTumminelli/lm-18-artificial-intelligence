@@ -1,19 +1,19 @@
 # [MFN0951] Bioinformatica
 
-Laurea magistrale in Informatica · Università degli Studi di Torino
+Computer Science MSc (LM-18) · Artificial Intelligence · University of Turin
 
-## Programma e modalità d’esame
+## Syllabus and assessment
 
-Da documentare con riferimento all’anno accademico e alla scheda ufficiale del corso.
+The academic year, official course sources, exam format, and grading criteria will be documented here.
 
-## Appunti e schemi
+## Notes and study summaries
 
-Materiali da aggiungere.
+Study materials will be added when available.
 
-## Esercizi
+## Exercises
 
-Tracce e svolgimenti da aggiungere se disponibili.
+Problem statements and worked solutions will be added when available.
 
-## Progetti
+## Projects
 
-Documentazione e istruzioni di avvio da aggiungere se previste dal corso.
+Project documentation and setup instructions will be added where applicable.
