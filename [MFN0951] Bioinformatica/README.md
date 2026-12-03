@@ -1,32 +1,66 @@
-# [MFN0951] Bioinformatica
 
-Computer Science MSc (LM-18) · Artificial Intelligence · University of Turin
+<div align="center">
 
-## Course resources
+# Bioinformatica
 
-- [UniTo Moodle (2024/2025)](https://informatica.i-learn.unito.it/course/view.php?id=3018)
+**MFN0951 · Academic Year 2024/2025**
 
-## Syllabus and assessment
+![Degree](https://img.shields.io/badge/Degree-LM--18-24292f?style=flat-square)
+![Curriculum](https://img.shields.io/badge/Curriculum-Artificial_Intelligence-24292f?style=flat-square)
+![University](https://img.shields.io/badge/University-Turin-9E1B32?style=flat-square)
 
-### 2024/2025 academic year
+</div>
 
-1. **Written exam.**
-2. **Oral exam.** Students selected a research paper, explained it, and discussed how it related to topics covered in the course.
+---
 
-This description reflects the assessment format experienced by the repository author in 2024/2025.
+## Course overview
 
-The course had no project requirement.
+| | |
+| :--- | :--- |
+| **Academic year** | 2024/2025 |
+| **Assessment** | Written + Oral |
+| **Project** | Not required |
+| **Course platform** | [UniTo Moodle ↗](https://informatica.i-learn.unito.it/course/view.php?id=3018) |
 
-### Paper presented at the oral exam
+## Study materials
 
-Pengcheng Xi, Chang Shu, and Rafik Goubran (2018). [Abnormality Detection in Mammography using Deep Convolutional Neural Networks](https://arxiv.org/abs/1803.01906).
+| Resource | Description | File |
+| :--- | :--- | :---: |
+| **Lecture notes** | Course theory and study notes | [PDF](./%5BMFN0951%5D%20Bioinformatica%20-%20Appunti.pdf) |
+| **Exercises** | Practice exercises and exam preparation | [PDF](./%5BMFN0951%5D%20Bioinformatica%20-%20Esercizi.pdf) |
+| **Annotated research paper** | Oral examination preparation | [PDF](./%5BMFN0951%5D%20Abnormality%20Detection%20in%20Mammography%20using%20Deep%20Convolutional%20Neural%20Networks%20-%20Annotazioni.pdf) |
 
-- [Annotated copy (PDF, Italian annotations)](./%5BMFN0951%5D%20Abnormality%20Detection%20in%20Mammography%20using%20Deep%20Convolutional%20Neural%20Networks%20-%20Annotazioni.pdf)
+> All study materials and annotations are in Italian.
 
-## Notes and study summaries
+## Assessment
 
-- [Bioinformatics notes (PDF, Italian)](./%5BMFN0951%5D%20Bioinformatica%20-%20Appunti.pdf)
+### 01 — Written examination
 
-## Exercises
+Written assessment.
 
-- [Bioinformatics exercises (PDF, Italian)](./%5BMFN0951%5D%20Bioinformatica%20-%20Esercizi.pdf)
+### 02 — Oral examination
+
+Presentation and discussion of a research paper, establishing
+connections with the topics covered throughout the course.
+
+#### Selected research paper
+
+**[Abnormality Detection in Mammography using Deep Convolutional Neural Networks](https://arxiv.org/abs/1803.01906)**
+
+*Pengcheng Xi, Chang Shu, Rafik Goubran · 2018*
+
+Research paper selected and presented during the oral examination.
+
+[Read the original paper ↗](https://arxiv.org/abs/1803.01906)
+·
+[View annotated copy](./%5BMFN0951%5D%20Abnormality%20Detection%20in%20Mammography%20using%20Deep%20Convolutional%20Neural%20Networks%20-%20Annotazioni.pdf)
+
+---
+
+<div align="center">
+<sub>
+University of Turin · MSc in Computer Science · Artificial Intelligence
+<br>
+Assessment details refer to the 2024/2025 academic year.
+</sub>
+</div>
