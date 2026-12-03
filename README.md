@@ -1,23 +1,18 @@
-# Guide agli esami di Informatica · UniTo
+# Computer Science MSc
 
-Schede per preparare gli esami della laurea magistrale in Informatica all’Università degli Studi di Torino. Ogni esame ha una pagina con il programma, le modalità di valutazione e i materiali di studio e progetto.
+Guide agli esami della laurea magistrale in Informatica (LM-18), Università degli Studi di Torino. L’indice raccoglie gli insegnamenti conclusi per cui è prevista una scheda.
 
 ## Indice degli esami
 
-| Esame | Stato della scheda |
+| Esame | Materiali |
 | --- | --- |
-| [Agenti Intelligenti](./agenti-intelligenti/README.md) | Da completare |
-| [Apprendimento Automatico](./apprendimento-automatico/README.md) | Da completare |
-| [Modellazione Dati e Processi Aziendali](./modellazione-dati-e-processi-aziendali/README.md) | Da completare |
-| [Teoria dei Giochi](./teoria-dei-giochi/README.md) | Da completare |
+| [[MFN0946] Economia e Gestione delle Imprese Net Based](./mfn0946/README.md) | Da aggiungere |
+| [[MFN0951] Bioinformatica](./mfn0951/README.md) | Da aggiungere |
+| [[INF0193] Metodologie e Tecnologie Didattiche per l’Informatica (PREFIT)](./inf0193/README.md) | Da aggiungere |
 
-## Come sono organizzate le schede
+## Struttura delle schede
 
-| Sezione | Contenuto |
-| --- | --- |
-| Programma e modalità d’esame | Anno accademico, fonti ufficiali, struttura delle prove e criteri di valutazione. |
-| Appunti e schemi | Teoria e materiali di ripasso organizzati per argomento. |
-| Esercizi | Tracce, svolgimenti e spiegazioni dei passaggi principali. |
-| Progetti | Obiettivi, requisiti, scelte tecniche e istruzioni di avvio, dove applicabili. |
-
-Le schede vengono aggiornate dopo la conclusione di ciascun esame. Le informazioni sulle prove fanno riferimento all’anno accademico indicato nella scheda.
+- **Programma e modalità d’esame** — anno accademico, fonti ufficiali, struttura delle prove e criteri di valutazione.
+- **Appunti e schemi** — teoria e materiali di ripasso organizzati per argomento.
+- **Esercizi** — tracce, svolgimenti e spiegazioni.
+- **Progetti** — obiettivi, requisiti, scelte tecniche e istruzioni di avvio, dove applicabili.
