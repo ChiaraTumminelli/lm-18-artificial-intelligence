@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Materiali di studio · Chiara Tumminelli</title>
+  <style>
+:root {
+  color-scheme: light;
+  font: 100%/1.55 system-ui, sans-serif;
+  color: #242020;
+  background: #f7f4ef;
+  --accent: #922b39;
+  --line: #dfd7cf;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { border-bottom: 1px solid var(--line); }
+.wrap { width: min(69rem, calc(100% - 2.5rem)); margin-inline: auto; }
+.masthead { display: flex; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+a { color: var(--accent); text-underline-offset: .2em; }
+.brand { color: inherit; font-weight: 700; text-decoration: none; }
+.intro { padding-block: clamp(2.5rem, 8vw, 6rem); }
+.intro p { margin: .25rem 0; }
+h1, h2, h3 { font-family: Georgia, serif; line-height: 1.12; }
+h1 { font-size: clamp(2.6rem, 7vw, 5.2rem); margin: .65rem 0; letter-spacing: -.05em; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.5rem); margin: 0 0 1rem; }
+h3 { font-size: 1.4rem; margin: .35rem 0 1rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
+.course, .card { background: #fffdfa; border: 1px solid var(--line); border-radius: .75rem; padding: 1.25rem; }
+.course small, #progress, #side { color: #69585a; }
+.course ul { padding-inline-start: 1.1rem; margin-bottom: 0; }
+.deck { margin-block: 4rem; max-width: 46rem; scroll-margin-top: 1rem; }
+.card { display: grid; align-content: center; min-height: 13rem; }
+#side { margin: 0; }
+#card-text { font: 1.45rem/1.45 Georgia, serif; margin-bottom: 0; }
+.controls { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+button { font: inherit; cursor: pointer; border: 1px solid var(--line); border-radius: .45rem; color: inherit; background: #fffdfa; padding: .55rem .8rem; }
+#flip { background: var(--accent); border-color: var(--accent); color: white; }
+button:disabled { opacity: .48; cursor: default; }
+:focus-visible { outline: 2px solid #922b39; outline-offset: 3px; }
+</style>
+</head>
+<body>
+  <header><div class="wrap masthead">
+    <a class="brand" href="./">Chiara Tumminelli</a>
+    <a href="https://github.com/ChiaraTumminelli/lm-18-artificial-intelligence">GitHub ↗</a>
+  </div></header>
+  <main class="wrap">
+    <section class="intro">
+      <p>Università di Torino · LM-18</p>
+      <h1>Materiali di studio</h1>
+      <p>Informatica magistrale · Intelligenza Artificiale</p>
+    </section>
+    <section aria-labelledby="courses-title">
+      <h2 id="courses-title">Corsi</h2>
+      <div id="courses" class="grid"></div>
+    </section>
+    <section id="flashcards" class="deck" aria-labelledby="deck-title">
+      <h2 id="deck-title">Flashcard di Agenti Intelligenti</h2>
+      <p>Mazzo dimostrativo · Ricerca euristica</p>
+      <p id="progress" role="status"></p>
+      <div id="card" class="card" aria-live="polite">
+        <p id="side"></p>
+        <p id="card-text"></p>
+      </div>
+      <div class="controls">
+        <button id="flip" type="button">Mostra soluzione</button>
+        <button id="known" type="button">Lo so</button>
+        <button id="retry" type="button">Non lo so</button>
+        <button id="shuffle" type="button">Mescola e ricomincia</button>
+      </div>
+    </section>
+  </main>
+<script>
+const courses = [
+  {
+    "code": "INF0193",
+    "title": "Metodologie e Tecnologie Didattiche per l’Informatica (PREFIT)",
+    "links": [
+      [
+        "Scheda del corso ↗",
+        "https://github.com/ChiaraTumminelli/lm-18-artificial-intelligence/blob/main/%5BINF0193%5D%20Metodologie%20e%20Tecnologie%20Didattiche%20per%20l%E2%80%99Informatica%20%28PREFIT%29/README.md"
+      ]
+    ]
+  },
+  {
+    "code": "MFN0946",
+    "title": "Economia e Gestione delle Imprese Net Based",
+    "links": [
+      [
+        "Appunti",
+        "./%5BMFN0946%5D%20Economia%20e%20Gestione%20delle%20Imprese%20Net%20Based/EGINB%20-%20Appunti.pdf"
+      ],
+      [
+        "Scheda del corso ↗",
+        "https://github.com/ChiaraTumminelli/lm-18-artificial-intelligence/blob/main/%5BMFN0946%5D%20Economia%20e%20Gestione%20delle%20Imprese%20Net%20Based/README.md"
+      ]
+    ]
+  },
+  {
+    "code": "MFN0951",
+    "title": "Bioinformatica",
+    "links": [
+      [
+        "Annotazioni",
+        "./%5BMFN0951%5D%20Bioinformatica/%5BMFN0951%5D%20Abnormality%20Detection%20in%20Mammography%20using%20Deep%20Convolutional%20Neural%20Networks%20-%20Annotazioni.pdf"
+      ],
+      [
+        "Appunti",
+        "./%5BMFN0951%5D%20Bioinformatica/%5BMFN0951%5D%20Bioinformatica%20-%20Appunti.pdf"
+      ],
+      [
+        "Esercizi",
+        "./%5BMFN0951%5D%20Bioinformatica/%5BMFN0951%5D%20Bioinformatica%20-%20Esercizi.pdf"
+      ],
+      [
+        "Scheda del corso ↗",
+        "https://github.com/ChiaraTumminelli/lm-18-artificial-intelligence/blob/main/%5BMFN0951%5D%20Bioinformatica/README.md"
+      ]
+    ]
+  },
+  {
+    "code": "MFN1348",
+    "title": "Agenti Intelligenti",
+    "links": [
+      [
+        "Flashcard dimostrative",
+        "#flashcards"
+      ]
+    ]
+  }
+];
+
+const cards = [
+  {
+    question: 'In A*, cosa rappresentano g(n), h(n) e f(n)?',
+    answer: 'g(n) è il costo del percorso già trovato fino a n. h(n) stima il costo restante. A* ordina la frontiera per f(n) = g(n) + h(n).',
+  },
+  {
+    question: 'Quando un’euristica è ammissibile?',
+    answer: 'Quando, per ogni stato, il costo stimato per raggiungere un obiettivo non supera il costo ottimo effettivo.',
+  },
+  {
+    question: 'Qual è la condizione di consistenza di un’euristica?',
+    answer: 'Per ogni transizione da n a n′ di costo c(n, n′), vale h(n) ≤ c(n, n′) + h(n′). Inoltre, l’euristica vale zero negli stati obiettivo.',
+  },
+  {
+    question: 'Come si comporta A* quando h(n) = 0 per tutti i nodi?',
+    answer: 'Ordina i nodi soltanto in base a g(n), come la ricerca a costo uniforme.',
+  },
+];
+
+const catalog = document.querySelector('#courses');
+for (const course of courses) {
+  const article = document.createElement('article');
+  article.className = 'course';
+  const code = document.createElement('small');
+  code.textContent = course.code;
+  const title = document.createElement('h3');
+  title.textContent = course.title;
+  const links = document.createElement('ul');
+  for (const [label, url] of course.links) {
+    const item = document.createElement('li');
+    const link = document.createElement('a');
+    link.href = url;
+    link.textContent = label;
+    item.append(link);
+    links.append(item);
+  }
+  article.append(code, title, links);
+  catalog.append(article);
+}
+
+const progress = document.querySelector('#progress');
+const side = document.querySelector('#side');
+const cardText = document.querySelector('#card-text');
+const flip = document.querySelector('#flip');
+const known = document.querySelector('#known');
+const retry = document.querySelector('#retry');
+const shuffle = document.querySelector('#shuffle');
+let queue = [...cards];
+let showingAnswer = false;
+
+function renderCard() {
+  const card = queue[0];
+  const finished = queue.length === 0;
+  progress.textContent = `${cards.length - queue.length} di ${cards.length} apprese`;
+  side.textContent = finished ? 'Sessione completata' : showingAnswer ? 'Soluzione' : 'Domanda';
+  cardText.textContent = finished
+    ? 'Hai segnato tutte le carte come «Lo so».'
+    : showingAnswer ? card.answer : card.question;
+  flip.textContent = showingAnswer ? 'Mostra domanda' : 'Mostra soluzione';
+  flip.disabled = known.disabled = retry.disabled = finished;
+}
+
+flip.addEventListener('click', () => {
+  showingAnswer = !showingAnswer;
+  renderCard();
+});
+
+known.addEventListener('click', () => {
+  queue.shift();
+  showingAnswer = false;
+  renderCard();
+  if (queue.length === 0) shuffle.focus();
+});
+
+retry.addEventListener('click', () => {
+  queue.push(queue.shift());
+  showingAnswer = false;
+  renderCard();
+});
+
+shuffle.addEventListener('click', () => {
+  queue = [...cards];
+  for (let index = queue.length - 1; index > 0; index--) {
+    const other = Math.floor(Math.random() * (index + 1));
+    [queue[index], queue[other]] = [queue[other], queue[index]];
+  }
+  showingAnswer = false;
+  renderCard();
+});
+
+renderCard();
+</script>
+</body>
+</html>
